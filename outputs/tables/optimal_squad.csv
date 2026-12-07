@@ -1,0 +1,21 @@
+id,web_name,team,element_type,now_cost,total_points,minutes,status,team_name,position_name,cost_m,points_per_m,squad_role
+29,White,1,2,61,174,2829,a,Arsenal,DEF,6.1,28.524590163934427,starter
+5,Gabriel,1,2,54,141,2894,a,Arsenal,DEF,5.4,26.11111111111111,starter
+245,Branthwaite,9,2,45,117,2936,a,Everton,DEF,4.5,26.0,starter
+220,Andersen,8,2,47,114,3240,a,Crystal Palace,DEF,4.7,24.25531914893617,starter
+326,Morris,12,4,47,140,2679,a,Luton,FWD,4.7,29.78723404255319,starter
+232,Mateta,8,4,51,136,2131,a,Crystal Palace,FWD,5.1,26.666666666666668,starter
+263,Pickford,9,1,48,144,3240,a,Everton,GK,4.8,30.0,starter
+362,Palmer,7,3,63,224,2349,a,Chelsea,MID,6.3,35.55555555555556,starter
+540,Rice,1,3,55,161,3045,a,Arsenal,MID,5.5,29.272727272727273,starter
+34,Bailey,2,3,55,146,1973,a,Aston Villa,MID,5.5,26.545454545454547,starter
+43,Douglas Luiz,2,3,54,145,2825,a,Aston Villa,MID,5.4,26.85185185185185,starter
+234,Mitchell,8,2,45,111,3045,a,Crystal Palace,DEF,4.5,24.666666666666668,bench
+688,Castagne,10,2,45,104,2539,a,Fulham,DEF,4.5,23.11111111111111,bench
+83,Senesi,3,2,44,98,2066,a,Bournemouth,DEF,4.4,22.27272727272727,bench
+468,Wood,16,4,48,116,1633,a,Nott'm Forest,FWD,4.8,24.166666666666668,bench
+82,Semenyo,3,4,45,104,1919,a,Bournemouth,FWD,4.5,23.11111111111111,bench
+524,Areola,19,1,42,110,2520,a,West Ham,GK,4.2,26.19047619047619,bench
+365,Rodrigo,13,3,56,145,2661,a,Man City,MID,5.6,25.892857142857146,bench
+382,Garnacho,14,3,50,124,2302,a,Man Utd,MID,5.0,24.8,bench
+630,Barkley,12,3,45,101,2578,a,Luton,MID,4.5,22.444444444444443,bench

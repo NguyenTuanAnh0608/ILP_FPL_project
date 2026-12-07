@@ -1,0 +1,21 @@
+id,web_name,team,element_type,now_cost,total_points,minutes,status,team_name,position_name,cost_m,points_per_m,squad_role
+29,White,1,2,61,174,2829,a,Arsenal,DEF,6.1,28.524590163934427,starter
+20,Saliba,1,2,59,153,3240,a,Arsenal,DEF,5.9,25.93220338983051,starter
+5,Gabriel,1,2,54,141,2894,a,Arsenal,DEF,5.4,26.11111111111111,starter
+245,Branthwaite,9,2,45,117,2936,a,Everton,DEF,4.5,26.0,starter
+326,Morris,12,4,47,140,2679,a,Luton,FWD,4.7,29.78723404255319,starter
+232,Mateta,8,4,51,136,2131,a,Crystal Palace,FWD,5.1,26.666666666666668,starter
+263,Pickford,9,1,48,144,3240,a,Everton,GK,4.8,30.0,starter
+362,Palmer,7,3,63,224,2349,a,Chelsea,MID,6.3,35.55555555555556,starter
+412,Gordon,15,3,64,175,2716,a,Newcastle,MID,6.4,27.34375,starter
+540,Rice,1,3,55,161,3045,a,Arsenal,MID,5.5,29.272727272727273,starter
+34,Bailey,2,3,55,146,1973,a,Aston Villa,MID,5.5,26.545454545454547,starter
+419,Lascelles,15,2,37,46,1077,i,Newcastle,DEF,3.7,12.432432432432432,bench
+473,Baldock,17,2,38,21,968,i,Sheffield Utd,DEF,3.8,5.526315789473684,bench
+157,Al-Dakhil,6,2,38,19,1055,i,Burnley,DEF,3.8,5.0,bench
+279,Muniz,10,4,44,94,1522,a,Fulham,FWD,4.4,21.363636363636363,bench
+538,Mubama,19,4,41,5,75,a,West Ham,FWD,4.1,1.2195121951219514,bench
+275,Leno,10,1,48,130,3240,a,Fulham,GK,4.8,27.083333333333336,bench
+43,Douglas Luiz,2,3,54,145,2825,a,Aston Villa,MID,5.4,26.85185185185185,bench
+365,Rodrigo,13,3,56,145,2661,a,Man City,MID,5.6,25.892857142857146,bench
+403,Anderson,15,3,42,32,845,a,Newcastle,MID,4.2,7.619047619047619,bench
